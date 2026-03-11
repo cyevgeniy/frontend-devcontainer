@@ -8,6 +8,7 @@
 	},
 	"customizations": {
 		"vscode": {
+			// Remove extensions that you don't want to use or add your own
 			"extensions": [
 				"dbaeumer.vscode-eslint",
 				"Vue.volar"
